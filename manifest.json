@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Jump Back",
+  "version": "1.0",
+  "description": "Click a quoted reply snippet in a claude.ai message to jump back to the original text in the chat.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Claude Jump Back",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
