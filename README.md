@@ -90,8 +90,13 @@ Click the puzzle-piece icon in Chrome's toolbar, then click the pin next to **Cl
 claude-jump-back/
 ├── manifest.json   # Extension setup (Manifest V3)
 ├── content.js      # The script that runs on claude.ai
+├── LICENSE         # MIT license
 └── icons/          # Toolbar and store icons (16, 48, 128 px)
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Ashutosh Aswani
 
 ## Author
 
