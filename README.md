@@ -23,6 +23,9 @@ With this extension:
 
 If the original text is far up in the chat, the extension keeps scrolling up until that part of the chat loads.
 
+> [!NOTE]
+> **It can jump to the wrong place.** claude.ai doesn't record where a quote came from, so the extension searches for the quoted text instead. It jumps to the **last place that text appears above your message**. If the same text appears more than once, for example a common phrase or a line that's repeated across answers, it may land on a later copy instead of the one you quoted. Quoting a longer, more distinctive piece of text makes this less likely.
+
 ## Install in Chrome
 
 The extension isn't on the Chrome Web Store, so you load it yourself in Developer mode. It takes about a minute.
@@ -76,6 +79,7 @@ Click the puzzle-piece icon in Chrome's toolbar, then click the pin next to **Cl
 | Clicking a quote does nothing | Reload the claude.ai tab. Check that the extension is turned on in `chrome://extensions`. |
 | "Manifest file is missing or unreadable" | You picked the wrong folder. Pick the folder that contains `manifest.json` directly, not the folder above it. |
 | It stopped working after a claude.ai update | claude.ai may have changed its page structure. Please [open an issue](https://github.com/ashutosh-2024/claude-jump-back/issues). |
+| It jumps to the wrong spot | The same text appears more than once, and the extension picks the last copy above your message. See the note under [What it does](#what-it-does). |
 | The quoted text isn't found | The quote may have been edited, or it may come from somewhere other than the current chat. The chat goes back to where you were. |
 
 ## Privacy
